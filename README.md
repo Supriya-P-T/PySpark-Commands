@@ -16,4 +16,4 @@ I am learning PySpark, a Python library used to work with large data. This repos
    pip install pyspark pandas
    ```
 3. Change the `java_home` path in the notebooks to your Java folder.
-4. Keep `Python1.csv` in the same folder and run the cells in order.
+4. Keep `csv` in the same folder and run the cells in order.
